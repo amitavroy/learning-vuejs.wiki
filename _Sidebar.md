@@ -1,3 +1,3 @@
 ### Table of Contents
 
-- [Home]
+-[Home](https://github.com/amitavroy/learning-vuejs/wiki)
